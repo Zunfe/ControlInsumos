@@ -1,0 +1,17 @@
+{
+  "name": "insumocontrol-dominio",
+  "version": "1.0.0",
+  "description": "Capa de dominio POO de InsumoControl (FEFO, lotes, alertas, predicción, permisos y aislamiento)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
