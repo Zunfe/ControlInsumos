@@ -1,7 +1,7 @@
 # InsumoControl – capa de dominio (POO, TypeScript)
 
 Control de inventario de insumos por lotes para la Clínica Odontológica Casteldent
-(Bosa Nova, Bogotá): regla FEFO, control de vencimientos, alertas, predicción de
+(Bosa Nova, Bogotá): reglas, control de vencimientos, alertas, predicción de
 demanda semanal, permisos por perfil y aislamiento entre negocios.
 
 ## Requisitos
